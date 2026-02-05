@@ -19,18 +19,19 @@
             // Step 6: Handle division
             // Step 7: Handle invalid operator
             if (operator == "+")
-                return num1 + num2
+                return num1 + num2;
             else if (operator == "-")
-                return num1 + num2
+                return num1 - num2;
+
             else if (operator == "*")
-                return num1 * num2 
-            else if (operator =="/")
+                return num1 * num2;
+
+            else if (operator == "/")
                 if (num2 == "0")
                     alert("undefined");
-                return num1 / num2  
-                
+                else if (num2 != "0")
+                    return num1 / num2;
         }
-
 
         // Get input from user
         // ask the user for the first number
@@ -45,10 +46,10 @@
         var result = calculate(num1, operator, num2);
 
 
-        
 
 
-            alert("Result: " + result);
+
+        alert("Result: " + result);
     </script>
 </body>
 
