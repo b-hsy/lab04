@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Step 1: Define calculate function
+        function calculate(num1, operator, num2) {
+            // TODO
+            // Step 2: Switch on the operator
+            // Step 3: Handle addition
+            // Step 4: Handle subtraction
+            // Step 5: Handle multiplication
+            // Step 6: Handle division
+            // Step 7: Handle invalid operator
+            if (operator == "+")
+                return num1 + num2
+            else if (operator == "-")
+                return num1 + num2
+            else if (operator == "*")
+                return num1 * num2 
+            else if (operator =="/")
+                if (num2 == "0")
+                    alert("undefined");
+                return num1 / num2  
+                
+        }
+
+
+        // Get input from user
+        // ask the user for the first number
+        var num1 = parseFloat(prompt("Enter a number:"));
+        // ask the user for the operator
+        var operator = prompt("Enter an operator (+, -, *, /):");
+        // ask the user for the second number
+        var num2 = parseFloat(prompt("Enter another number:"));
+
+        // Perform calculation and display result
+        // perform the calculation based on the operator, and display the result
+        var result = calculate(num1, operator, num2);
+
+
+        
+
+
+            alert("Result: " + result);
+    </script>
+</body>
+
+</html>
